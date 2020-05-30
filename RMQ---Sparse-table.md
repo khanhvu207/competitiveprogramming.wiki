@@ -1,3 +1,7 @@
+## Sparse table 
+![definition](http://community.topcoder.com/i/education/lca/RMQ_007.gif)
+
+## Code
 ```c++
 void init(int *A){
 	for(int i=1;i<=n;++i) rmq[0][i]=A[i];
