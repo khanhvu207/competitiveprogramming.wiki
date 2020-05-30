@@ -9,12 +9,6 @@ You could find my notes and templates of well-known algorithms  in CP here.
   https://codeforces.com/contest/585/submission/75938637
   https://github.com/khanhvu207/competitiveprogramming/blob/master/VNSPOJ/raygun.cpp
 
-* Geometric convex hull (Graham's scan)
-  https://github.com/khanhvu207/competitiveprogramming/blob/master/tools/convexhull.cpp
-
-* C++ bigInteger with Karatsuba multiplication and base 10^9
-  https://github.com/khanhvu207/competitiveprogramming/blob/master/tools/bigInteger.cpp
-
 * 2D/3D geometry template  
   https://github.com/khanhvu207/competitiveprogramming/blob/master/tools/geometry.cpp
 
@@ -30,9 +24,6 @@ You could find my notes and templates of well-known algorithms  in CP here.
 * Summation of GCD(i, j) / multiplicative function
   https://github.com/khanhvu207/competitiveprogramming/blob/master/VNSPOJ/gcdsum.cpp
 
-* Bitmask trie  
-  https://github.com/khanhvu207/competitiveprogramming/blob/master/VNSPOJ/median.cpp
-
 * Fast long long multiplication using c++ overflow trick  
   https://codeforces.com/blog/entry/15884
 
@@ -44,15 +35,3 @@ You could find my notes and templates of well-known algorithms  in CP here.
 
 * Random numbers generator mt19937   
   ```mt19937_64 rng(chrono::steady_clock::now().time_since_epoch().count());```  
-
-* Double base/modulos rolling hash  
-  https://codeforces.com/contest/1326/submission/75979019  
-
-* Sieve of Eratosthenes (bitset) and prime factorization  
-  https://github.com/khanhvu207/competitiveprogramming/blob/master/tools/sieve.cpp  
-
-* Extended Euclidean Algorithm (Solving Diophantine equations)  
-  https://codeforces.com/contest/801/submission/71382747  
-
-* Stirling number of 2nd kind  
-  https://codeforces.com/contest/1342/submission/79092245   
