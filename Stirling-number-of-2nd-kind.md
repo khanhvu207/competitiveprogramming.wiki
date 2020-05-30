@@ -1,5 +1,5 @@
 ## Stirling number of 2nd kind
-The Stirling numbers of the second kind counts **the number of ways to partition a set of n objects into k non-empty subsets.** 
+The Stirling numbers of the second kind counts **the number of ways to partition a set of n objects into k non-empty subsets.**  
 ![formula](https://wikimedia.org/api/rest_v1/media/math/render/svg/f6804fc81d0be09e3345b48778c4f965966657e3)
 ## Code - O(K*log(N)^2)
 ```c++
