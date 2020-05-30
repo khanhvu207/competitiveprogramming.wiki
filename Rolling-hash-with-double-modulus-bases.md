@@ -1,7 +1,7 @@
 ## Rolling hash
 
 The code below supports:
-  * Two bases/modulus hash
+  * Two bases/modulus hashing.
   * Gets the hash value of segments from both prefix and suffix perspectives. 
 
 ## Code 
