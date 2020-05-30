@@ -1,16 +1,6 @@
 # Welcome to the **competitiveprogramming** wiki!
 
-You could find my notes and templates of well-known algorithms  in CP here.
-
-* Mobius inversion  
-  https://codeforces.com/blog/entry/53925
-
-* Precompute Mobius transformation  
-  https://codeforces.com/contest/585/submission/75938637
-  https://github.com/khanhvu207/competitiveprogramming/blob/master/VNSPOJ/raygun.cpp
-
-* 2D/3D geometry template  
-  https://github.com/khanhvu207/competitiveprogramming/blob/master/tools/geometry.cpp
+You could find my notes and templates of well-known algorithms in CP here.
 
 * SOS DP and iterate over all the subsets of a mask in O(3^n)  
   https://codeforces.com/blog/entry/45223
