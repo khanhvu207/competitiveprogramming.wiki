@@ -1,4 +1,4 @@
-# Welcome to the **competitiveprogramming** wiki!
+# Welcome to the **competitive programming** wiki!
 
 You could find my notes and templates of well-known algorithms in CP here.
 
