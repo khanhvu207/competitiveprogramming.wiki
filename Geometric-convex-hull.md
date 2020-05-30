@@ -3,7 +3,7 @@
 
 [Algorithm](https://iq.opengenus.org/graham-scan-convex-hull/)  
 
-* Let points[0..n-1] be the input array.
+Let points[0..n-1] be the input array.
 
   1. Find the bottom-most point by comparing y coordinate of all points. If there are two points with the same y value, then the point with smaller x coordinate value is considered. Let the bottom-most point be P0. Put P0 at first position in output hull.
 
