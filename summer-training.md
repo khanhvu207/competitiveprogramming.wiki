@@ -1,0 +1,9 @@
+## Goal
+1. 300 Codeforces problem.
+2. Reach at least 1900+ rating on Codeforces.
+3. Upsolve Atcoder Regular Contest from ARC059 to ARC090.
+4. ...
+
+## Stats track 
+* [Codeforces Visualizer](https://cfviz.netlify.app/).
+* [Google SpreadSheet](https://docs.google.com/spreadsheets/d/1O-3fvea8CW_Fl3imDQxwW3xgbSz6_DmkeWkfEUO9z_M/edit?usp=sharing).
