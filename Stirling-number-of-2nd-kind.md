@@ -42,6 +42,6 @@ int main() {
     cin.tie(nullptr);
     cout.tie(nullptr);
     f[0] = 1LL;
-    for (int i = 1; i < MX; ++i) f[i] = f[i - 1] * i * 1 LL % MOD;
+    for (int i = 1; i < MX; ++i) f[i] = f[i - 1] * i * 1LL % MOD;
 }
 ```
