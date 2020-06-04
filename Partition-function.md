@@ -10,8 +10,8 @@ or
 ![b](https://wikimedia.org/api/rest_v1/media/math/render/svg/a53fd48d431ec9aa7cdf1dd68065c3336a449bbe)  
 Where G is the [generalized pentagonal numbers sequence](https://en.wikipedia.org/wiki/Pentagonal_number).  
 
-## Code - O(NlogN)
-This following MES topic suggested [a simple method for computing P(n) in O(NlogN) time-complexity](https://math.stackexchange.com/questions/607139/how-to-use-pentagonal-number-theorem-to-determine-partitions-of-n).
+## Code - O(N^1.5)
+This following MES topic suggested [a simple method for computing P(n) in O(N^1.5) time-complexity](https://math.stackexchange.com/questions/607139/how-to-use-pentagonal-number-theorem-to-determine-partitions-of-n).
 ```c++
 const ll MOD=1e9+7;
 const int N=2e5+5;
