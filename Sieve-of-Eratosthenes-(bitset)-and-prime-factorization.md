@@ -1,6 +1,6 @@
 ## Sieve of Eratosthenes (bitset) and prime factorization
 
-* 32 times faster due to the usage of std::bitset.
+* 8 times faster due to the usage of std::bitset.
 * Prime factorization: O(logN).
 
 ## Code
