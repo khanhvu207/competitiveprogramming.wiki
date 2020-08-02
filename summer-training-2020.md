@@ -7,4 +7,5 @@
 
 ## Stats track 
 * [Codeforces Visualizer](https://cfviz.netlify.app/).
-* [Google SpreadSheet](https://docs.google.com/spreadsheets/d/1O-3fvea8CW_Fl3imDQxwW3xgbSz6_DmkeWkfEUO9z_M/edit?usp=sharing).
+* [Google SpreadSheet](https://docs.google.com/spreadsheets/d/1O-3fvea8CW_Fl3imDQxwW3xgbSz6_DmkeWkfEUO9z_M/edit?usp=sharing).  
+* [Atcoder checklist](https://kenkoooo.com/atcoder/#/table/suisei).
