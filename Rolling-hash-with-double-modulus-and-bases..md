@@ -15,7 +15,7 @@ ll base2 = rng() % 300;
 ll pb[N], pb2[N];
 struct double_hash {
     int sz;
-    vector < ll > pref[2], suff[2];
+    vector <ll> pref[2], suff[2];
     double_hash(string s) {
         sz = s.size();
         for (int i = 0; i < 2; ++i) pref[i].resize(sz + 5, 0), suff[i].resize(sz + 5, 0);
@@ -31,17 +31,17 @@ struct double_hash {
             suff[1][i] = (suff[1][i - 1] * base2 % MOD2 + (s[i] - 'a' + 1LL) % MOD2) % MOD2;
         }
     }
-    pair < ll, ll > get_prefix(int l, int r) {
+    pair <ll, ll> get_prefix(int l, int r) {
         ll val = (pref[0][r] - (l ? pref[0][l - 1] : 0LL) * pb[r - l + 1] + MOD * MOD) % MOD;
         ll val2 = (pref[1][r] - (l ? pref[1][l - 1] : 0LL) * pb2[r - l + 1] + MOD2 * MOD2) % MOD2;
-        return pair < ll, ll > (val, val2);
+        return pair <ll, ll> (val, val2);
     }
-    pair < ll, ll > get_suffix(int l, int r) {
+    pair <ll, ll> get_suffix(int l, int r) {
         l = sz - l - 1, r = sz - r - 1;
         swap(l, r);
         ll val = (suff[0][r] - (l ? suff[0][l - 1] : 0LL) * pb[r - l + 1] + MOD * MOD) % MOD;
         ll val2 = (suff[1][r] - (l ? suff[1][l - 1] : 0LL) * pb2[r - l + 1] + MOD2 * MOD2) % MOD2;
-        return pair < ll, ll > (val, val2);
+        return pair <ll, ll> (val, val2);
     }
 };
 
