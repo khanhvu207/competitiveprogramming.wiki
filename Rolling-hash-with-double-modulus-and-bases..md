@@ -46,10 +46,6 @@ struct double_hash {
 };
 
 int main() {
-    #
-    ifdef kvutxdy
-    freopen("C:/Users/khanh/OneDrive/RoadtoPurple/Code/Codeforces/input.in", "r", stdin);#
-    endif
     ios_base::sync_with_stdio(false);
     cin.tie(nullptr);
     cout.tie(nullptr);
