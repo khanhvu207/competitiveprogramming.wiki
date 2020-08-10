@@ -1,4 +1,4 @@
-## Bitmask trie
+## Binary trie
 
 Decompose numbers into binary string and perform trie operations.  
 
