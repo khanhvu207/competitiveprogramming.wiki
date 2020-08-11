@@ -6,18 +6,18 @@
 ## Code
 ```c++
 const int MAXSIEVE = 31622778;
-bitset < MAXSIEVE > notComposite;
-vector < int > prime;
+bitset <MAXSIEVE> notComposite;
+vector <int> prime;
 
 ll countDivisors(ll x) {
     int res = 1 LL;
     for (int p: prime) {
-        if (p * p * 1 LL > x) break;
-        int cnt = 1 LL;
+        if (p * p * 1LL > x) break;
+        int cnt = 1LL;
         while (x % p == 0) ++cnt, x /= p;
         res *= cnt;
     }
-    if (x > 1) res *= 2 LL;
+    if (x > 1) res *= 2LL;
     return res;
 }
 
