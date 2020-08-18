@@ -3,12 +3,15 @@
 You could find my notes and templates of well-known algorithms in CP here.
 
 * SOS DP and iterate over all the subsets of a mask in O(3^n)  
-  https://codeforces.com/blog/entry/45223
+  https://codeforces.com/blog/entry/45223  
+
+* Zeta transformation  
+  https://codeforces.com/blog/entry/72488
 
 * GCC optimization - speed up for Naive Algorithm  
   https://codeforces.com/blog/entry/66279 
 
-* Expected value of square of the number of pips / Calculate EV(X^2)  
+* Expected value of the squared number of pips / Calculate EV(X^2)  
   https://codeforces.com/blog/entry/62792
 
 * Summation of GCD(i, j) / multiplicative function
