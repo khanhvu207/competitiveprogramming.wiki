@@ -3,7 +3,7 @@
 2. Reach at least 1900+ rating on Codeforces.
 3. Upsolve Atcoder Regular Contest from ARC059 to ARC090.
 4. Solve CSES problems.
-5. Practice Olympiad-math problems.
+5. Practice Olympiad-math problems. 
 
 ## Stats track 
 * [Codeforces Visualizer](https://cfviz.netlify.app/).
