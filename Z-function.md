@@ -1,3 +1,5 @@
+* https://cp-algorithms.com/string/z-function.html
+
 ```c++
 template<class T> 
 vector<T> z_function(const vector<T>& s){
