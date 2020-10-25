@@ -45,7 +45,7 @@ bool isInside(const Point &x,const Circle &c){
 }
  
 Point get_center(double bx,double by,double cx,double cy){
-	double B=bx*bx+by*by; 
+    double B=bx*bx+by*by; 
     double C=cx*cx+cy*cy; 
     double D=bx*cy-by*cx; 
     return Point((cy*B-by*C)/(2*D),(bx*C-cx*B)/(2*D)); 
